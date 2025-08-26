@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>payoo recap</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body>
+    <main class="flex justify-center">
+        <div class="mockup-phone">
+            <div class="mockup-phone-camera"></div>
+            <div class="mockup-phone-display text-white bg-base-200 grid place-content-center">
+                <!-- add money form start -->
+
+                <div class=" stats shadow bg-black ">
+                    <div class="stat">
+                        <div id="Balance" class="stat-value text-white">9400</div>
+                        <div class="text-white stat-desc">Avilable Balance</div>
+                    </div>
+                </div>
+                <!-- add money form end -->
+                <div class="divider text-white"></div>
+
+                <!-- user action btn start -->
+                    <div class="flex spech-between">
+                        
+                <button id="addMoneyBtn" class="btn btn-lg">Add Money</button>
+                <button id="cashOutBtn" class="btn btn-lg">Cash out</button>
+                    </div>
+
+
+
+                <!-- user action btn end -->
+
+                <!-- add money form start -->
+
+                <div id="add-money-form" class="hidden card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
+                    <div class="card-body">
+                        <fieldset class="fieldset">
+                            <label class="label text-black">Amount</label>
+                            <input id="amount" type="text" class="input text-black" placeholder="Enter Amount" />
+                            <label class="label text-black">Pin Number</label>
+                            <input id="pinNumberInput" type="password" class="input text-black" placeholder="Enter Pin Number" />
+                            <button id="loginBtn" class="btn btn-primary mt-4">Add Money</button>
+                        </fieldset>
+                    </div>
+                </div>
+                <!-- add money form end -->
+
+                <!-- cashout form start -->
+                 
+                <div id="cash-out-form" class="hidden card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
+                    <div class="card-body">
+                        <fieldset class="fieldset">
+                            <label class="label text-black">Amount</label>
+                            <input id="cash-out-amount" type="text" class="input text-black" placeholder="Enter Amount" />
+                            <label class="label text-black">Pin Number</label>
+                            <input id="cash-out-pinNumber" type="password" class="input text-black" placeholder="Enter Pin Number" />
+                            <button id="cashoutBtn" class="btn btn-primary mt-4">Cash Out</button>
+                        </fieldset>
+                    </div>
+                </div>
+                <!-- cashout form end -->
+
+            </div>
+
+
+
+
+
+
+
+        </div>
+
+    </main>
+
+
+
+
+
+    <script src="/js/home.js"></script>
+    <script src="/js/features.js"></script>
+</body>
+
+</html>
